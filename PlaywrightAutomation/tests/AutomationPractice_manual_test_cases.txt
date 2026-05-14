@@ -1,0 +1,200 @@
+AutomationPractice Page Manual Test Cases
+URL: https://rahulshettyacademy.com/AutomationPractice/
+
+Overview:
+This document defines manual test cases for the Rahul Shetty Academy Practice Page. It covers all visible interactive features found on the page, including edge cases and validations for radio buttons, autocomplete, dropdowns, checkboxes, window/tab switches, alerts, tables, hide/show controls, mouse hover, and iframe content.
+
+Preconditions:
+- A supported browser is installed (Chrome, Edge, Firefox, etc.).
+- Internet access is available.
+- The test page is reachable.
+- Browser cache and cookies are cleared before the first run if required.
+
+Test Case Format:
+ID | Feature | Steps | Expected Result | Edge Case / Notes
+
+TC001 | Page Load and Title
+Steps:
+  1. Navigate to https://rahulshettyacademy.com/AutomationPractice/
+Expected Result:
+  - Page loads successfully.
+  - Page title is "Practice Page".
+  - All major page sections are visible: Radio Button Example, Suggession Class Example, Dropdown Example, Checkbox Example, Switch Window Example, Switch Tab Example, Switch To Alert Example, Web Table Example, Element Displayed Example, Web Table Fixed header, Mouse Hover Example, iFrame Example.
+
+TC002 | Radio Button Selection
+Steps:
+  1. On the Radio Button Example section, select Radio1.
+  2. Select Radio2.
+  3. Select Radio3.
+Expected Result:
+  - Only one radio button is selected at a time.
+  - Selection changes correctly for each click.
+Edge Case:
+  - Verify that clicking an already selected radio button keeps it selected.
+
+TC003 | Autocomplete / Suggestion Input
+Steps:
+  1. In the Suggession Class Example field, type "ind".
+  2. Select a matching suggestion from the autocomplete list.
+Expected Result:
+  - Suggestions appear while typing.
+  - Selecting a suggestion populates the input with the chosen value.
+Edge Cases:
+  - Type a non-existing value and verify that no invalid suggestion can be selected.
+  - Clear the field and confirm suggestions disappear.
+
+TC004 | Dropdown Selection
+Steps:
+  1. Open the Dropdown Example combobox.
+  2. Select Option1.
+  3. Select Option2.
+  4. Select Option3.
+Expected Result:
+  - Default option is "Select".
+  - Each option can be selected successfully.
+  - The selected option is displayed in the dropdown.
+Edge Case:
+  - Verify that selecting the already selected option does not change the state unexpectedly.
+
+TC005 | Checkbox Selection
+Steps:
+  1. Click Option1, Option2, and Option3 checkboxes individually.
+  2. Unselect each checkbox.
+Expected Result:
+  - Each checkbox can be selected and deselected independently.
+  - The selected state is visible.
+Edge Case:
+  - Verify multiple checkboxes can be selected simultaneously.
+
+TC006 | Open New Window
+Steps:
+  1. Click "Open Window" in the Switch Window Example.
+  2. Observe the new window behavior.
+Expected Result:
+  - A new browser window opens.
+  - The new window loads valid content.
+Edge Cases:
+  - Verify the original window remains open.
+  - Verify the new window can be closed without affecting the original page.
+
+TC007 | Open New Tab
+Steps:
+  1. Click the "Open Tab" link in the Switch Tab Example.
+Expected Result:
+  - A new browser tab opens.
+  - The new tab navigates to https://www.qaclickacademy.com.
+Edge Case:
+  - Verify the original tab remains open and accessible after the new tab opens.
+
+TC008 | JavaScript Alert Dialog
+Steps:
+  1. Enter a valid name in the "Enter Your Name" textbox.
+  2. Click the "Alert" button.
+Expected Result:
+  - A browser alert dialog appears with the entered name.
+  - The alert is dismissed correctly.
+Edge Cases:
+  - Leave the name field empty and click "Alert" to verify behavior.
+
+TC009 | JavaScript Confirm Dialog - Accept
+Steps:
+  1. Enter a name in the textbox.
+  2. Click the "Confirm" button.
+  3. Accept the confirmation dialog.
+Expected Result:
+  - Confirmation dialog displays the entered name.
+  - The action completes successfully after accepting.
+Edge Cases:
+  - Verify the page handles acceptance without error.
+
+TC010 | JavaScript Confirm Dialog - Cancel
+Steps:
+  1. Enter a name in the textbox.
+  2. Click the "Confirm" button.
+  3. Cancel the confirmation dialog.
+Expected Result:
+  - Confirmation dialog closes without accepting.
+  - The page remains stable and no error is shown.
+
+TC011 | Web Table Content Verification
+Steps:
+  1. Locate the Web Table Example section.
+  2. Confirm the instructor, course, and price content for each row.
+Expected Result:
+  - All table rows and columns render correctly.
+  - Data matches the expected instructor and course names.
+Edge Cases:
+  - Verify the price values are numeric and displayed for each row.
+
+TC012 | Web Table Fixed Header Scroll
+Steps:
+  1. Scroll within the Web Table Fixed header section if possible.
+  2. Confirm header remains visible while content scrolls.
+Expected Result:
+  - Table header stays fixed and visible.
+  - Data rows scroll normally.
+Edge Case:
+  - Verify column alignment remains correct while scrolling.
+
+TC013 | Hide/Show Element Controls
+Steps:
+  1. Click "Hide" in the Element Displayed Example.
+  2. Verify the textbox is hidden.
+  3. Click "Show".
+Expected Result:
+  - The textbox becomes hidden when "Hide" is clicked.
+  - The textbox becomes visible again when "Show" is clicked.
+Edge Cases:
+  - Click "Hide" twice, then "Show", and verify state.
+  - Click "Show" while the textbox is already visible.
+
+TC014 | Mouse Hover Menu
+Steps:
+  1. Hover over the "Mouse Hover" button in the Mouse Hover Example.
+  2. Observe the hover menu options.
+Expected Result:
+  - Hover menu appears when the element is hovered.
+  - Menu options are visible and accessible.
+Edge Cases:
+  - Move the mouse away and verify the menu closes.
+  - Hover and click the menu option if available.
+
+TC015 | iFrame Content Validation
+Steps:
+  1. Locate the iFrame Example section.
+  2. Switch into the iframe.
+  3. Verify the iframe content loads correctly.
+Expected Result:
+  - The iframe is present.
+  - The expected content inside the iframe is visible.
+Edge Cases:
+  - Verify the iframe still loads if the parent page is refreshed.
+  - Verify scrolling inside the iframe works if needed.
+
+TC016 | Section Navigation and Page Links
+Steps:
+  1. Click the top page navigation buttons or links if available (Home, Practice, Login, Signup).
+Expected Result:
+  - Each visible navigation button works and navigates to the expected target.
+Edge Cases:
+  - Verify the Practice button keeps the user on the same page if already there.
+
+TC017 | Boundary and Negative Testing
+Steps:
+  1. Attempt invalid inputs in suggestion field and alert text field.
+  2. Attempt to submit with blank required fields where applicable.
+Expected Result:
+  - Invalid or blank inputs are handled gracefully.
+  - No unexpected errors or broken dialogs occur.
+
+TC018 | Cross-browser Basic Check
+Steps:
+  1. Execute key interactions in different browsers: Chrome, Edge, Firefox.
+Expected Result:
+  - Core functionality behaves consistently across browsers.
+  - Alerts, hover, iframes, and table rendering work in each browser.
+
+Notes:
+- If any feature is not accessible or not present, update the test suite with the actual page behavior.
+- Use a fresh browser session for each key test case if possible to avoid state carryover.
+- For automation mapping, use clear element labels and stable selectors where available.

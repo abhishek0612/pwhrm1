@@ -1,0 +1,6 @@
+Count of products: 3
+[ 'ADIDAS ORIGINAL', 'ZARA COAT 3', 'iphone 13 pro' ]
+ Thankyou for the order. 
+ | 69f74816f86ba51a659daac3 | 
+Your Orders
+ order summary 
